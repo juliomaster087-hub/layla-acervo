@@ -3,7 +3,7 @@
 ## Repositório
 - Repositório público: `juliomaster087-hub/layla-acervo`
 - Catálogo inicial: `catalog/provas.json`
-- Registros: 12 fontes oficiais — 6 ETEC, 3 IFSP e 3 ENEM.
+- Registros: 13 fontes oficiais — 6 ETEC, 4 IFSP e 3 ENEM.
 - PDFs: nenhum arquivo de prova foi copiado para este repositório.
 - Direitos: todos os registros seguem como `not_verified`.
 
