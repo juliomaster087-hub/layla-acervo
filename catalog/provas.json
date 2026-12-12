@@ -18,7 +18,8 @@
       "answerKeyUrl": "https://fatweb.s3.amazonaws.com/vestibulinhoetec/gabarito/20251468190/Gabarito.pdf",
       "sourceStatus": "official_files_verified",
       "assetsStatus": "exam_and_key_links_verified_50_questions_24_pages",
-      "rightsStatus": "not_verified"
+      "rightsStatus": "not_verified",
+      "lastReviewedAt": "2026-12-12"
     },
     {
       "id": "etec-2025-2",
@@ -31,7 +32,8 @@
       "answerKeyUrl": "https://vestibulinho.etec.sp.gov.br/wp-content/uploads/2025/07/VESTIBULINHO-GABARITO-OFICIAL-edita.pdf",
       "sourceStatus": "official_files_found",
       "assetsStatus": "exam_and_key_links_found",
-      "rightsStatus": "not_verified"
+      "rightsStatus": "not_verified",
+      "lastReviewedAt": "2026-12-12"
     },
     {
       "id": "etec-2024-1",
@@ -44,7 +46,8 @@
       "answerKeyUrl": "https://fatweb.s3.amazonaws.com/vestibulinhoetec/gabarito/202423718/Gabarito.pdf",
       "sourceStatus": "official_files_verified",
       "assetsStatus": "exam_and_key_links_verified_24_pages",
-      "rightsStatus": "not_verified"
+      "rightsStatus": "not_verified",
+      "lastReviewedAt": "2026-12-12"
     },
     {
       "id": "etec-2024-2",
@@ -57,7 +60,8 @@
       "answerKeyUrl": "https://fatweb.s3.amazonaws.com/vestibulinhoetec/gabarito/20242918930/Gabarito-retificado.pdf",
       "sourceStatus": "official_files_verified",
       "assetsStatus": "exam_and_corrected_key_links_verified_24_pages",
-      "rightsStatus": "not_verified"
+      "rightsStatus": "not_verified",
+      "lastReviewedAt": "2026-12-12"
     },
     {
       "id": "etec-2023-1",
@@ -70,7 +74,8 @@
       "answerKeyUrl": "https://fatweb.s3.amazonaws.com/vestibulinhoetec/gabarito/202311698/Gabarito.pdf",
       "sourceStatus": "official_files_verified",
       "assetsStatus": "exam_and_key_links_verified_24_pages",
-      "rightsStatus": "not_verified"
+      "rightsStatus": "not_verified",
+      "lastReviewedAt": "2026-12-12"
     },
     {
       "id": "etec-2023-2",
@@ -83,7 +88,8 @@
       "answerKeyUrl": "https://fatweb.s3.amazonaws.com/vestibulinhoetec/gabarito/202323718/Gabarito.pdf",
       "sourceStatus": "official_files_verified",
       "assetsStatus": "exam_and_key_links_verified_24_pages",
-      "rightsStatus": "not_verified"
+      "rightsStatus": "not_verified",
+      "lastReviewedAt": "2026-12-12"
     },
     {
       "id": "ifsp-2025-1",
@@ -96,7 +102,8 @@
       "answerKeyBUrl": "https://processoseletivo.ifsp.edu.br/media/public/8/8qgf9tz1lbiv2axxso73djdss/1o/1oc87bmngzeohlirpaw7ubne4.pdf",
       "sourceStatus": "official_final_keys_verified",
       "assetsStatus": "final_answer_keys_A_B_direct_links_verified_exam_PDF_links_pending",
-      "rightsStatus": "not_verified"
+      "rightsStatus": "not_verified",
+      "lastReviewedAt": "2026-12-12"
     },
     {
       "id": "ifsp-2025-2",
@@ -107,7 +114,8 @@
       "sourceUrl": "https://www.ifsp.edu.br/processos-seletivos/90-processos-seletivos/467-processo-seletivo-cursos-tecnicos",
       "sourceStatus": "official_portal_found",
       "assetsStatus": "specific_documents_to_identify",
-      "rightsStatus": "not_verified"
+      "rightsStatus": "not_verified",
+      "lastReviewedAt": "2026-12-12"
     },
     {
       "id": "ifsp-2024-1",
@@ -120,7 +128,8 @@
       "answerKeyBUrl": "https://processoseletivo.ifsp.edu.br/media/public/b/bwjctxb8f3ngkl7ybi9f94db/cr/cro9pran3muc3gwj2530fir6s.pdf",
       "sourceStatus": "official_final_keys_verified",
       "assetsStatus": "final_answer_keys_A_B_direct_links_verified_exam_PDF_links_pending",
-      "rightsStatus": "not_verified"
+      "rightsStatus": "not_verified",
+      "lastReviewedAt": "2026-12-12"
     },
     {
       "id": "ifsp-2023-1",
@@ -135,7 +144,8 @@
       "answerKeyBUrl": "https://processoseletivo.ifsp.edu.br/media/public/q/qg2gziqi0vpk4k8i1byzal6k/ae/aenc5okfizwqbdzlhhnqezq19.pdf",
       "sourceStatus": "official_files_verified",
       "assetsStatus": "two_exam_versions_and_final_keys_verified",
-      "rightsStatus": "not_verified"
+      "rightsStatus": "not_verified",
+      "lastReviewedAt": "2026-12-12"
     },
     {
       "id": "enem-2025",
@@ -146,7 +156,8 @@
       "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos/2025",
       "sourceStatus": "official_page_found",
       "assetsStatus": "multiple_booklets_and_keys_listed",
-      "rightsStatus": "not_verified"
+      "rightsStatus": "not_verified",
+      "lastReviewedAt": "2026-12-12"
     },
     {
       "id": "enem-2024",
@@ -157,7 +168,8 @@
       "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos/2024",
       "sourceStatus": "official_archive_year_found",
       "assetsStatus": "individual_files_to_verify",
-      "rightsStatus": "not_verified"
+      "rightsStatus": "not_verified",
+      "lastReviewedAt": "2026-12-12"
     },
     {
       "id": "enem-2023",
@@ -168,7 +180,8 @@
       "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos/2023",
       "sourceStatus": "official_archive_year_found",
       "assetsStatus": "individual_files_to_verify",
-      "rightsStatus": "not_verified"
+      "rightsStatus": "not_verified",
+      "lastReviewedAt": "2026-12-12"
     }
   ]
 }
