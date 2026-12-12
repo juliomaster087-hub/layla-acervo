@@ -1,0 +1,117 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "LAYLA Question Metadata",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "examId",
+    "questionNumber",
+    "sourceReference",
+    "subject",
+    "topic",
+    "skill",
+    "difficulty",
+    "reviewStatus",
+    "rightsStatus"
+  ],
+  "properties": {
+    "examId": {
+      "type": "string"
+    },
+    "questionNumber": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "booklet": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "sourcePage": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1
+    },
+    "sourceReference": {
+      "type": "string",
+      "description": "Identificador ou URL da fonte oficial; não inserir o conteúdo da questão."
+    },
+    "subject": {
+      "type": "string"
+    },
+    "topic": {
+      "type": "string"
+    },
+    "skill": {
+      "type": "string"
+    },
+    "difficulty": {
+      "enum": [
+        "very_easy",
+        "easy",
+        "medium",
+        "hard",
+        "very_hard",
+        "unknown"
+      ]
+    },
+    "classificationMethod": {
+      "type": "string"
+    },
+    "reviewStatus": {
+      "enum": [
+        "pending_review",
+        "reviewed",
+        "rejected"
+      ]
+    },
+    "reviewedAt": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "rightsStatus": {
+      "enum": [
+        "not_verified",
+        "rights_cleared",
+        "not_permitted"
+      ]
+    },
+    "rightsEvidence": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "notes": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "examples": [
+    {
+      "examId": "etec-2025-1",
+      "questionNumber": 1,
+      "booklet": "único",
+      "sourcePage": 2,
+      "sourceReference": "https://fonte-oficial.example/prova.pdf",
+      "subject": "Matemática",
+      "topic": "Proporcionalidade",
+      "skill": "Resolver problema envolvendo razão e proporção",
+      "difficulty": "medium",
+      "classificationMethod": "human_review",
+      "reviewStatus": "pending_review",
+      "reviewedAt": null,
+      "rightsStatus": "not_verified",
+      "rightsEvidence": null,
+      "notes": "Exemplo de estrutura; não corresponde a uma questão real."
+    }
+  ]
+}
