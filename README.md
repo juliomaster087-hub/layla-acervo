@@ -18,7 +18,7 @@ Repositório público de **referências oficiais, metadados e curadoria** de pro
 - `analysis/`: relatórios agregados e estatísticas próprias, sem reproduzir conteúdo protegido.
 
 ## Status inicial
-12 registros de fontes (6 ETEC, 3 IFSP e 3 ENEM) foram migrados do catálogo de desenvolvimento da LAYLA. Nem todos possuem links individuais para cada caderno e gabarito. Os direitos de redistribuição permanecem **não verificados**.
+13 registros de fontes (6 ETEC, 4 IFSP e 3 ENEM) foram migrados do catálogo de desenvolvimento da LAYLA. Nem todos possuem links individuais para cada caderno e gabarito. Os direitos de redistribuição permanecem **não verificados**.
 
 ## Regras de segurança
 - Não enviar chaves de API, tokens, dados pessoais ou credenciais para este repositório.
