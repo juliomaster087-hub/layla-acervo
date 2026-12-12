@@ -1,0 +1,157 @@
+{
+  "schemaVersion": "1.0.0",
+  "updatedAt": "2026-12-12",
+  "purpose": "Manifesto para a futura ingestão automatizada das provas. A IA deve buscar e ler os documentos nas fontes oficiais indicadas; este arquivo não contém enunciados nem alternativas.",
+  "policy": {
+    "publishQuestionText": false,
+    "publishExamPdf": false,
+    "reason": "Acesso público às provas não comprova autorização de republicação. Só publicar texto, imagens ou PDFs após autorização/licença documentada.",
+    "allowedBeforeRightsClearance": [
+      "URLs oficiais",
+      "metadados bibliográficos",
+      "gabaritos como referência de conferência, sujeitos à verificação",
+      "estatísticas agregadas e classificação pedagógica original"
+    ]
+  },
+  "ingestionContract": {
+    "requiredFieldsPerQuestion": [
+      "sourceId",
+      "questionNumber",
+      "subject",
+      "topic",
+      "skill",
+      "difficulty",
+      "answerKey",
+      "sourcePage",
+      "extractionConfidence",
+      "reviewStatus"
+    ],
+    "reviewStatusInitial": "pending",
+    "mustNotInventMissingContent": true,
+    "mustKeepSourcePage": true,
+    "mustVerifyAnswerKeyAgainstOfficialFinalKey": true,
+    "humanReviewRequiredBeforeStudentUse": true
+  },
+  "sources": [
+    {
+      "sourceId": "etec-2025-1",
+      "track": "ETEC",
+      "examPdf": "https://fatweb.s3.amazonaws.com/vestibulinhoetec/gabarito/20251468190/Prova.pdf",
+      "answerKeyPdf": "https://fatweb.s3.amazonaws.com/vestibulinhoetec/gabarito/20251468190/Gabarito.pdf",
+      "officialLandingPage": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2025",
+      "availability": "direct_exam_and_key_links",
+      "questionCount": 50,
+      "ingestionStatus": "not_downloaded_or_processed",
+      "rightsStatus": "not_verified"
+    },
+    {
+      "sourceId": "etec-2025-2",
+      "track": "ETEC",
+      "examPdf": "https://vestibulinho.etec.sp.gov.br/wp-content/uploads/2025/07/VESTIBULINHO.pdf",
+      "answerKeyPdf": "https://vestibulinho.etec.sp.gov.br/wp-content/uploads/2025/07/VESTIBULINHO-GABARITO-OFICIAL-edita.pdf",
+      "officialLandingPage": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2025",
+      "availability": "direct_exam_and_key_links_found",
+      "ingestionStatus": "not_downloaded_or_processed",
+      "rightsStatus": "not_verified"
+    },
+    {
+      "sourceId": "etec-2024-1",
+      "track": "ETEC",
+      "examPdf": "https://fatweb.s3.amazonaws.com/vestibulinhoetec/gabarito/202423718/Prova.pdf",
+      "answerKeyPdf": "https://fatweb.s3.amazonaws.com/vestibulinhoetec/gabarito/202423718/Gabarito.pdf",
+      "officialLandingPage": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+      "availability": "direct_exam_and_key_links",
+      "ingestionStatus": "not_downloaded_or_processed",
+      "rightsStatus": "not_verified"
+    },
+    {
+      "sourceId": "etec-2024-2",
+      "track": "ETEC",
+      "examPdf": "https://fatweb.s3.amazonaws.com/vestibulinhoetec/gabarito/20242918930/Prova.pdf",
+      "answerKeyPdf": "https://fatweb.s3.amazonaws.com/vestibulinhoetec/gabarito/20242918930/Gabarito-retificado.pdf",
+      "officialLandingPage": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
+      "availability": "direct_exam_and_corrected_key_links",
+      "ingestionStatus": "not_downloaded_or_processed",
+      "rightsStatus": "not_verified"
+    },
+    {
+      "sourceId": "etec-2023-1",
+      "track": "ETEC",
+      "examPdf": "https://fatweb.s3.amazonaws.com/vestibulinhoetec/gabarito/202311698/Prova.pdf",
+      "answerKeyPdf": "https://fatweb.s3.amazonaws.com/vestibulinhoetec/gabarito/202311698/Gabarito.pdf",
+      "officialLandingPage": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2023",
+      "availability": "direct_exam_and_key_links",
+      "ingestionStatus": "not_downloaded_or_processed",
+      "rightsStatus": "not_verified"
+    },
+    {
+      "sourceId": "etec-2023-2",
+      "track": "ETEC",
+      "examPdf": "https://fatweb.s3.amazonaws.com/vestibulinhoetec/gabarito/202323718/Prova.pdf",
+      "answerKeyPdf": "https://fatweb.s3.amazonaws.com/vestibulinhoetec/gabarito/202323718/Gabarito.pdf",
+      "officialLandingPage": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2023",
+      "availability": "direct_exam_and_key_links",
+      "ingestionStatus": "not_downloaded_or_processed",
+      "rightsStatus": "not_verified"
+    },
+    {
+      "sourceId": "ifsp-2023-1",
+      "track": "IFSP",
+      "examPdfA": "https://processoseletivo.ifsp.edu.br/media/public/q/qg2gziqi0vpk4k8i1byzal6k/s2/s2xkoara2al1j67cqtc0w73e.pdf",
+      "examPdfB": "https://processoseletivo.ifsp.edu.br/media/public/q/qg2gziqi0vpk4k8i1byzal6k/by/by81chc5656nrcaousdrqrvwe.pdf",
+      "answerKeyPdfA": "https://processoseletivo.ifsp.edu.br/media/public/q/qg2gziqi0vpk4k8i1byzal6k/53/535oi0mhk0846ow08oz4jj673.pdf",
+      "answerKeyPdfB": "https://processoseletivo.ifsp.edu.br/media/public/q/qg2gziqi0vpk4k8i1byzal6k/ae/aenc5okfizwqbdzlhhnqezq19.pdf",
+      "officialLandingPage": "https://processoseletivo.ifsp.edu.br/tecnico-integrado-2023-1/todos-documentos/",
+      "availability": "direct_A_B_exam_and_key_links",
+      "ingestionStatus": "not_downloaded_or_processed",
+      "rightsStatus": "not_verified"
+    },
+    {
+      "sourceId": "ifsp-2024-1",
+      "track": "IFSP",
+      "examLandingPage": "https://processoseletivo.ifsp.edu.br/cursos-tecnicos-2024-1/todos-documentos/",
+      "answerKeyPdfA": "https://processoseletivo.ifsp.edu.br/media/public/b/bwjctxb8f3ngkl7ybi9f94db/96/96i12dn3fnbnrn4z5rmrb4as.pdf",
+      "answerKeyPdfB": "https://processoseletivo.ifsp.edu.br/media/public/b/bwjctxb8f3ngkl7ybi9f94db/cr/cro9pran3muc3gwj2530fir6s.pdf",
+      "availability": "official_exam_A_B_listed_direct_exam_urls_pending",
+      "ingestionStatus": "not_downloaded_or_processed",
+      "rightsStatus": "not_verified"
+    },
+    {
+      "sourceId": "ifsp-2025-1",
+      "track": "IFSP",
+      "examLandingPage": "https://processoseletivo.ifsp.edu.br/cursos-tecnicos-2025-1/todos-documentos/",
+      "answerKeyPdfA": "https://processoseletivo.ifsp.edu.br/media/public/8/8qgf9tz1lbiv2axxso73djdss/9q/9q0ijty2sm074vi52c4fm9x5v.pdf",
+      "answerKeyPdfB": "https://processoseletivo.ifsp.edu.br/media/public/8/8qgf9tz1lbiv2axxso73djdss/1o/1oc87bmngzeohlirpaw7ubne4.pdf",
+      "availability": "official_exam_A_B_listed_direct_exam_urls_pending",
+      "ingestionStatus": "not_downloaded_or_processed",
+      "rightsStatus": "not_verified"
+    },
+    {
+      "sourceId": "enem-2023",
+      "track": "ENEM",
+      "officialLandingPage": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos/2023",
+      "scope": "Aplicação regular, cadernos regulares dos dias 1 e 2; escolher um caderno-base por dia para evitar duplicar itens equivalentes.",
+      "availability": "official_page_lists_exam_and_key_links_by_day_and_color",
+      "ingestionStatus": "not_downloaded_or_processed",
+      "rightsStatus": "not_verified"
+    },
+    {
+      "sourceId": "enem-2024",
+      "track": "ENEM",
+      "officialLandingPage": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos/2024",
+      "scope": "Aplicação regular, cadernos regulares dos dias 1 e 2; escolher um caderno-base por dia para evitar duplicar itens equivalentes.",
+      "availability": "official_page_lists_exam_and_key_links_by_day_and_color",
+      "ingestionStatus": "not_downloaded_or_processed",
+      "rightsStatus": "not_verified"
+    },
+    {
+      "sourceId": "enem-2025",
+      "track": "ENEM",
+      "officialLandingPage": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos/2025",
+      "scope": "Aplicação regular, cadernos regulares dos dias 1 e 2; escolher um caderno-base por dia para evitar duplicar itens equivalentes.",
+      "availability": "official_page_lists_exam_and_key_links_by_day_and_color",
+      "ingestionStatus": "not_downloaded_or_processed",
+      "rightsStatus": "not_verified"
+    }
+  ]
+}
