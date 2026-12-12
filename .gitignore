@@ -1,0 +1,20 @@
+# Documentos originais e arquivos de trabalho — não versionar
+*.pdf
+*.PDF
+*.doc
+*.docx
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.tif
+*.tiff
+
+# Segredos e arquivos locais
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.DS_Store
+Thumbs.db
