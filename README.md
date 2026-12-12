@@ -12,13 +12,14 @@ Repositório público de **referências oficiais, metadados e curadoria** de pro
 
 ## Estrutura
 - `catalog/provas.json`: catálogo estruturado de fontes e documentos.
+- `catalog/ingestao.json`: manifesto legível por máquina com links oficiais, disponibilidade dos PDFs e contrato de extração para a futura IA.
 - `docs/DIREITOS_E_CURADORIA.md`: regras de uso, ingestão e revisão.
 - `docs/STATUS_ACERVO.md`: estado atual e próximas etapas.
 - `metadata/`: metadados pedagógicos revisados, quando houver base para publicá-los.
 - `analysis/`: relatórios agregados e estatísticas próprias, sem reproduzir conteúdo protegido.
 
 ## Status inicial
-13 registros de fontes (6 ETEC, 4 IFSP e 3 ENEM) foram migrados do catálogo de desenvolvimento da LAYLA. Nem todos possuem links individuais para cada caderno e gabarito. Os direitos de redistribuição permanecem **não verificados**.
+13 registros de fontes (6 ETEC, 4 IFSP e 3 ENEM) foram migrados do catálogo de desenvolvimento da LAYLA. O manifesto `catalog/ingestao.json` organiza os documentos identificados e sinaliza os links individuais ainda pendentes. Os PDFs não foram copiados nem processados; os direitos de redistribuição permanecem **não verificados**.
 
 ## Regras de segurança
 - Não enviar chaves de API, tokens, dados pessoais ou credenciais para este repositório.
