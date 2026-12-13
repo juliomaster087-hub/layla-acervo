@@ -44,3 +44,7 @@ Não colocar chaves, tokens, credenciais, dados de candidatos ou informações p
 
 ## Custos
 O projeto não deve cadastrar cartão, habilitar faturamento ou aceitar serviços que possam gerar cobrança. Ao atingir limites gratuitos, pausar o processamento; nunca ativar fallback pago automaticamente.
+
+
+## Auditoria documental (13/12/2026)
+Consulte docs/AUDITORIA_DIREITOS_2026-12-13.md. Até existir licença ou autorização escrita, ficam mantidos somente links oficiais e metadados; cópia, armazenamento, extração em lote, processamento Gemini e republicação não estão liberados.
