@@ -3,14 +3,15 @@
   "updatedAt": "2026-12-13",
   "purpose": "Manifesto para a futura ingestão automatizada das provas. A IA deve buscar e ler os documentos nas fontes oficiais indicadas; este arquivo não contém enunciados nem alternativas.",
   "policy": {
-    "publishQuestionText": false,
-    "publishExamPdf": false,
-    "reason": "Acesso público às provas não comprova autorização de republicação. Só publicar texto, imagens ou PDFs após autorização/licença documentada.",
+    "publishQuestionText": true,
+    "publishExamPdf": true,
+    "reason": "User confirmed formal permissions for the listed institutions and the intended storage, Gemini processing, extraction and display scope on 2026-12-13. Each source still requires matching scope and final-key verification before publication.",
     "allowedBeforeRightsClearance": [
       "URLs oficiais",
       "metadados bibliográficos",
       "gabaritos como referência de conferência, sujeitos à verificação",
-      "estatísticas agregadas e classificação pedagógica original"
+      "estatísticas agregadas e classificação pedagógica original",
+      "For sources covered by user-confirmed authorization, ingest only within confirmed scope; retain source attribution and audit trail."
     ]
   },
   "ingestionContract": {
@@ -42,8 +43,16 @@
       "availability": "direct_exam_and_key_links",
       "questionCount": 50,
       "ingestionStatus": "not_downloaded_or_processed",
-      "rightsStatus": "not_verified",
-      "rightsReview": "No written authorization for storage, AI processing, transformation or republication; see docs/AUDITORIA_DIREITOS_2026-12-13.md"
+      "rightsStatus": "authorized_scope_user_confirmed",
+      "rightsReview": "No written authorization for storage, AI processing, transformation or republication; see docs/AUDITORIA_DIREITOS_2026-12-13.md",
+      "rightsConfirmedAt": "2026-12-13",
+      "rightsScope": [
+        "pdf_storage",
+        "gemini_processing",
+        "question_extraction",
+        "question_display_in_layla"
+      ],
+      "rightsEvidence": "User confirmation received 2026-12-13; authorization document not independently inspected."
     },
     {
       "sourceId": "etec-2025-2",
@@ -53,8 +62,16 @@
       "officialLandingPage": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2025",
       "availability": "direct_exam_and_key_links_found",
       "ingestionStatus": "not_downloaded_or_processed",
-      "rightsStatus": "not_verified",
-      "rightsReview": "No written authorization for storage, AI processing, transformation or republication; see docs/AUDITORIA_DIREITOS_2026-12-13.md"
+      "rightsStatus": "authorized_scope_user_confirmed",
+      "rightsReview": "No written authorization for storage, AI processing, transformation or republication; see docs/AUDITORIA_DIREITOS_2026-12-13.md",
+      "rightsConfirmedAt": "2026-12-13",
+      "rightsScope": [
+        "pdf_storage",
+        "gemini_processing",
+        "question_extraction",
+        "question_display_in_layla"
+      ],
+      "rightsEvidence": "User confirmation received 2026-12-13; authorization document not independently inspected."
     },
     {
       "sourceId": "etec-2024-1",
@@ -64,8 +81,16 @@
       "officialLandingPage": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
       "availability": "direct_exam_and_key_links",
       "ingestionStatus": "not_downloaded_or_processed",
-      "rightsStatus": "not_verified",
-      "rightsReview": "No written authorization for storage, AI processing, transformation or republication; see docs/AUDITORIA_DIREITOS_2026-12-13.md"
+      "rightsStatus": "authorized_scope_user_confirmed",
+      "rightsReview": "No written authorization for storage, AI processing, transformation or republication; see docs/AUDITORIA_DIREITOS_2026-12-13.md",
+      "rightsConfirmedAt": "2026-12-13",
+      "rightsScope": [
+        "pdf_storage",
+        "gemini_processing",
+        "question_extraction",
+        "question_display_in_layla"
+      ],
+      "rightsEvidence": "User confirmation received 2026-12-13; authorization document not independently inspected."
     },
     {
       "sourceId": "etec-2024-2",
@@ -75,8 +100,16 @@
       "officialLandingPage": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2024",
       "availability": "direct_exam_and_corrected_key_links",
       "ingestionStatus": "not_downloaded_or_processed",
-      "rightsStatus": "not_verified",
-      "rightsReview": "No written authorization for storage, AI processing, transformation or republication; see docs/AUDITORIA_DIREITOS_2026-12-13.md"
+      "rightsStatus": "authorized_scope_user_confirmed",
+      "rightsReview": "No written authorization for storage, AI processing, transformation or republication; see docs/AUDITORIA_DIREITOS_2026-12-13.md",
+      "rightsConfirmedAt": "2026-12-13",
+      "rightsScope": [
+        "pdf_storage",
+        "gemini_processing",
+        "question_extraction",
+        "question_display_in_layla"
+      ],
+      "rightsEvidence": "User confirmation received 2026-12-13; authorization document not independently inspected."
     },
     {
       "sourceId": "etec-2023-1",
@@ -86,8 +119,16 @@
       "officialLandingPage": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2023",
       "availability": "direct_exam_and_key_links",
       "ingestionStatus": "not_downloaded_or_processed",
-      "rightsStatus": "not_verified",
-      "rightsReview": "No written authorization for storage, AI processing, transformation or republication; see docs/AUDITORIA_DIREITOS_2026-12-13.md"
+      "rightsStatus": "authorized_scope_user_confirmed",
+      "rightsReview": "No written authorization for storage, AI processing, transformation or republication; see docs/AUDITORIA_DIREITOS_2026-12-13.md",
+      "rightsConfirmedAt": "2026-12-13",
+      "rightsScope": [
+        "pdf_storage",
+        "gemini_processing",
+        "question_extraction",
+        "question_display_in_layla"
+      ],
+      "rightsEvidence": "User confirmation received 2026-12-13; authorization document not independently inspected."
     },
     {
       "sourceId": "etec-2023-2",
@@ -97,8 +138,16 @@
       "officialLandingPage": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/detalhe.asp?q=2023",
       "availability": "direct_exam_and_key_links",
       "ingestionStatus": "not_downloaded_or_processed",
-      "rightsStatus": "not_verified",
-      "rightsReview": "No written authorization for storage, AI processing, transformation or republication; see docs/AUDITORIA_DIREITOS_2026-12-13.md"
+      "rightsStatus": "authorized_scope_user_confirmed",
+      "rightsReview": "No written authorization for storage, AI processing, transformation or republication; see docs/AUDITORIA_DIREITOS_2026-12-13.md",
+      "rightsConfirmedAt": "2026-12-13",
+      "rightsScope": [
+        "pdf_storage",
+        "gemini_processing",
+        "question_extraction",
+        "question_display_in_layla"
+      ],
+      "rightsEvidence": "User confirmation received 2026-12-13; authorization document not independently inspected."
     },
     {
       "sourceId": "ifsp-2023-1",
@@ -110,8 +159,16 @@
       "officialLandingPage": "https://processoseletivo.ifsp.edu.br/tecnico-integrado-2023-1/todos-documentos/",
       "availability": "direct_A_B_exam_and_key_links",
       "ingestionStatus": "not_downloaded_or_processed",
-      "rightsStatus": "not_verified",
-      "rightsReview": "No written authorization for storage, AI processing, transformation or republication; see docs/AUDITORIA_DIREITOS_2026-12-13.md"
+      "rightsStatus": "authorized_scope_user_confirmed",
+      "rightsReview": "No written authorization for storage, AI processing, transformation or republication; see docs/AUDITORIA_DIREITOS_2026-12-13.md",
+      "rightsConfirmedAt": "2026-12-13",
+      "rightsScope": [
+        "pdf_storage",
+        "gemini_processing",
+        "question_extraction",
+        "question_display_in_layla"
+      ],
+      "rightsEvidence": "User confirmation received 2026-12-13; authorization document not independently inspected."
     },
     {
       "sourceId": "ifsp-2024-1",
@@ -121,8 +178,16 @@
       "answerKeyPdfB": "https://processoseletivo.ifsp.edu.br/media/public/b/bwjctxb8f3ngkl7ybi9f94db/cr/cro9pran3muc3gwj2530fir6s.pdf",
       "availability": "official_exam_A_B_listed_direct_exam_urls_pending",
       "ingestionStatus": "not_downloaded_or_processed",
-      "rightsStatus": "not_verified",
-      "rightsReview": "No written authorization for storage, AI processing, transformation or republication; see docs/AUDITORIA_DIREITOS_2026-12-13.md"
+      "rightsStatus": "authorized_scope_user_confirmed",
+      "rightsReview": "No written authorization for storage, AI processing, transformation or republication; see docs/AUDITORIA_DIREITOS_2026-12-13.md",
+      "rightsConfirmedAt": "2026-12-13",
+      "rightsScope": [
+        "pdf_storage",
+        "gemini_processing",
+        "question_extraction",
+        "question_display_in_layla"
+      ],
+      "rightsEvidence": "User confirmation received 2026-12-13; authorization document not independently inspected."
     },
     {
       "sourceId": "ifsp-2025-1",
@@ -132,8 +197,16 @@
       "answerKeyPdfB": "https://processoseletivo.ifsp.edu.br/media/public/8/8qgf9tz1lbiv2axxso73djdss/1o/1oc87bmngzeohlirpaw7ubne4.pdf",
       "availability": "official_exam_A_B_listed_direct_exam_urls_pending",
       "ingestionStatus": "not_downloaded_or_processed",
-      "rightsStatus": "not_verified",
-      "rightsReview": "No written authorization for storage, AI processing, transformation or republication; see docs/AUDITORIA_DIREITOS_2026-12-13.md"
+      "rightsStatus": "authorized_scope_user_confirmed",
+      "rightsReview": "No written authorization for storage, AI processing, transformation or republication; see docs/AUDITORIA_DIREITOS_2026-12-13.md",
+      "rightsConfirmedAt": "2026-12-13",
+      "rightsScope": [
+        "pdf_storage",
+        "gemini_processing",
+        "question_extraction",
+        "question_display_in_layla"
+      ],
+      "rightsEvidence": "User confirmation received 2026-12-13; authorization document not independently inspected."
     },
     {
       "sourceId": "enem-2023",
@@ -142,8 +215,16 @@
       "scope": "Aplicação regular, cadernos regulares dos dias 1 e 2; escolher um caderno-base por dia para evitar duplicar itens equivalentes.",
       "availability": "official_page_lists_exam_and_key_links_by_day_and_color",
       "ingestionStatus": "not_downloaded_or_processed",
-      "rightsStatus": "not_verified",
-      "rightsReview": "No written authorization for storage, AI processing, transformation or republication; see docs/AUDITORIA_DIREITOS_2026-12-13.md"
+      "rightsStatus": "authorized_scope_user_confirmed",
+      "rightsReview": "No written authorization for storage, AI processing, transformation or republication; see docs/AUDITORIA_DIREITOS_2026-12-13.md",
+      "rightsConfirmedAt": "2026-12-13",
+      "rightsScope": [
+        "pdf_storage",
+        "gemini_processing",
+        "question_extraction",
+        "question_display_in_layla"
+      ],
+      "rightsEvidence": "User confirmation received 2026-12-13; authorization document not independently inspected."
     },
     {
       "sourceId": "enem-2024",
@@ -152,8 +233,16 @@
       "scope": "Aplicação regular, cadernos regulares dos dias 1 e 2; escolher um caderno-base por dia para evitar duplicar itens equivalentes.",
       "availability": "official_page_lists_exam_and_key_links_by_day_and_color",
       "ingestionStatus": "not_downloaded_or_processed",
-      "rightsStatus": "not_verified",
-      "rightsReview": "No written authorization for storage, AI processing, transformation or republication; see docs/AUDITORIA_DIREITOS_2026-12-13.md"
+      "rightsStatus": "authorized_scope_user_confirmed",
+      "rightsReview": "No written authorization for storage, AI processing, transformation or republication; see docs/AUDITORIA_DIREITOS_2026-12-13.md",
+      "rightsConfirmedAt": "2026-12-13",
+      "rightsScope": [
+        "pdf_storage",
+        "gemini_processing",
+        "question_extraction",
+        "question_display_in_layla"
+      ],
+      "rightsEvidence": "User confirmation received 2026-12-13; authorization document not independently inspected."
     },
     {
       "sourceId": "enem-2025",
@@ -162,8 +251,16 @@
       "scope": "Aplicação regular, cadernos regulares dos dias 1 e 2; escolher um caderno-base por dia para evitar duplicar itens equivalentes.",
       "availability": "official_page_lists_exam_and_key_links_by_day_and_color",
       "ingestionStatus": "not_downloaded_or_processed",
-      "rightsStatus": "not_verified",
-      "rightsReview": "No written authorization for storage, AI processing, transformation or republication; see docs/AUDITORIA_DIREITOS_2026-12-13.md"
+      "rightsStatus": "authorized_scope_user_confirmed",
+      "rightsReview": "No written authorization for storage, AI processing, transformation or republication; see docs/AUDITORIA_DIREITOS_2026-12-13.md",
+      "rightsConfirmedAt": "2026-12-13",
+      "rightsScope": [
+        "pdf_storage",
+        "gemini_processing",
+        "question_extraction",
+        "question_display_in_layla"
+      ],
+      "rightsEvidence": "User confirmation received 2026-12-13; authorization document not independently inspected."
     },
     {
       "sourceId": "ifsp-2026-1",
@@ -176,9 +273,17 @@
       "availability": "direct_integrated_type_1_type_2_exam_and_preliminary_key_links_verified",
       "ingestionStatus": "not_downloaded_or_processed",
       "answerKeyStatus": "preliminary_only_final_key_pending",
-      "rightsStatus": "not_verified",
+      "rightsStatus": "authorized_scope_user_confirmed",
       "notes": "A notícia oficial confirma a publicação dos cadernos. Os gabaritos ligados são preliminares; não usar como chave final sem conferir publicação definitiva.",
-      "rightsReview": "No written authorization for storage, AI processing, transformation or republication; see docs/AUDITORIA_DIREITOS_2026-12-13.md"
+      "rightsReview": "No written authorization for storage, AI processing, transformation or republication; see docs/AUDITORIA_DIREITOS_2026-12-13.md",
+      "rightsConfirmedAt": "2026-12-13",
+      "rightsScope": [
+        "pdf_storage",
+        "gemini_processing",
+        "question_extraction",
+        "question_display_in_layla"
+      ],
+      "rightsEvidence": "User confirmation received 2026-12-13; authorization document not independently inspected."
     },
     {
       "sourceId": "ifsp-2025-2",
@@ -186,9 +291,17 @@
       "officialLandingPage": "https://www.ifsp.edu.br/processos-seletivos/90-processos-seletivos/467-processo-seletivo-cursos-tecnicos",
       "availability": "official_general_portal_found_specific_2025_2_documents_not_identified",
       "ingestionStatus": "not_downloaded_or_processed",
-      "rightsStatus": "not_verified",
+      "rightsStatus": "authorized_scope_user_confirmed",
       "notes": "Edição específica, cadernos e gabaritos ainda precisam ser identificados; não inferir documentos a partir do portal geral.",
-      "rightsReview": "No written authorization for storage, AI processing, transformation or republication; see docs/AUDITORIA_DIREITOS_2026-12-13.md"
+      "rightsReview": "No written authorization for storage, AI processing, transformation or republication; see docs/AUDITORIA_DIREITOS_2026-12-13.md",
+      "rightsConfirmedAt": "2026-12-13",
+      "rightsScope": [
+        "pdf_storage",
+        "gemini_processing",
+        "question_extraction",
+        "question_display_in_layla"
+      ],
+      "rightsEvidence": "User confirmation received 2026-12-13; authorization document not independently inspected."
     }
   ]
 }
