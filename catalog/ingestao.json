@@ -166,6 +166,15 @@
       "answerKeyStatus": "preliminary_only_final_key_pending",
       "rightsStatus": "not_verified",
       "notes": "A notícia oficial confirma a publicação dos cadernos. Os gabaritos ligados são preliminares; não usar como chave final sem conferir publicação definitiva."
+    },
+    {
+      "sourceId": "ifsp-2025-2",
+      "track": "IFSP",
+      "officialLandingPage": "https://www.ifsp.edu.br/processos-seletivos/90-processos-seletivos/467-processo-seletivo-cursos-tecnicos",
+      "availability": "official_general_portal_found_specific_2025_2_documents_not_identified",
+      "ingestionStatus": "not_downloaded_or_processed",
+      "rightsStatus": "not_verified",
+      "notes": "Edição específica, cadernos e gabaritos ainda precisam ser identificados; não inferir documentos a partir do portal geral."
     }
   ]
 }
