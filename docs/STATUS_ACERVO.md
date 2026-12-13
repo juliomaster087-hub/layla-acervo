@@ -1,66 +1,44 @@
 # Estado do acervo — 2026-12-13
 
 ## Repositório
-- Repositório público: `juliomaster087-hub/layla-acervo`
-- Catálogo estruturado: `catalog/provas.json`
-- Manifesto de ingestão: `catalog/ingestao.json`
+- Repositório: `juliomaster087-hub/layla-acervo`
+- Catálogo: `catalog/provas.json`
+- Manifesto: `catalog/ingestao.json`
 - Fontes registradas: 14 — 6 ETEC, 5 IFSP e 3 ENEM.
-- PDFs: nenhum arquivo de prova foi copiado para este repositório.
-- Direitos: todos os registros seguem como `not_verified`.
 
-## Atualização desta etapa
+## Atualização de permissões
+Em 13/12/2026, o responsável pelo projeto confirmou expressamente que obteve permissões formais para ENEM/INEP, Centro Paula Souza/ETEC e IFSP, abrangendo armazenamento dos PDFs, processamento pelo Gemini, extração de questões e exibição na LAYLA.
+- O documento de autorização não foi compartilhado nem inspecionado independentemente.
+- Os registros usam `authorized_scope_user_confirmed`, para distinguir a confirmação recebida de uma verificação documental independente.
+- A ingestão deve respeitar condições, atribuição, prazo, território, limites de redistribuição e eventuais direitos de terceiros previstos em cada autorização.
+- Se uma autorização não cobrir determinado arquivo ou operação, esse item permanece bloqueado até esclarecimento.
 
-### IFSP — Processo seletivo 2026.1
-- Localizada notícia oficial do IFSP que confirma a disponibilização de cadernos e gabaritos do processo seletivo 2026.
-- Links diretos dos cadernos integrados Tipo 1 e Tipo 2 registrados.
-- Links dos gabaritos preliminares registrados separadamente.
-- O gabarito está explicitamente marcado como preliminar; não será usado como chave final até conferência da publicação definitiva.
-- Os cadernos acessados indicam 30 questões no integrado: 15 de Língua Portuguesa e 15 de Matemática.
-- Direitos de extração, armazenamento, transformação e exibição continuam sem verificação.
-
-## Inventário existente
-
+## Inventário e pendências de conteúdo
 ### ETEC
-- 2025.1 e 2025.2: links para caderno e gabarito encontrados.
-- 2024.1 e 2024.2: links encontrados; 2024.2 usa gabarito retificado.
-- 2023.1 e 2023.2: links encontrados.
-- Página oficial atual de provas e gabaritos: https://vestibulinho.etec.sp.gov.br/provas-gabaritos/
+- 2023.1, 2023.2, 2024.1, 2024.2, 2025.1 e 2025.2 registrados.
+- Conferir individualmente cadernos e gabaritos, inclusive retificações.
 
 ### IFSP
-- 2023.1 integrado: cadernos A/B e gabaritos finais A/B com links diretos.
-- 2024.1 e 2025.1: páginas oficiais e gabaritos finais A/B com links diretos; links dos cadernos ainda pendentes no inventário.
-- 2025.2: portal geral localizado; documentos específicos ainda precisam ser identificados.
-- 2026.1: cadernos integrados Tipo 1/2 e gabaritos preliminares com links diretos; gabarito final pendente.
+- 2023.1: cadernos A/B e gabaritos finais identificados.
+- 2024.1 e 2025.1: páginas oficiais e gabaritos finais identificados; links dos cadernos pendentes.
+- 2025.2: documentos específicos ainda precisam ser identificados.
+- 2026.1: cadernos Tipo 1/2 e gabaritos preliminares identificados; localizar gabarito final antes de validar respostas.
 
 ### ENEM
-- 2023, 2024 e 2025: páginas oficiais por ano registradas.
-- O Inep lista cadernos e gabaritos por dia, cor e tipo de aplicação; os registros individuais ainda precisam ser desmembrados e conferidos.
-- Para evitar duplicação, selecionar um caderno-base por dia para a matriz de itens, mantendo versões e aplicações especiais identificadas separadamente.
+- 2023, 2024 e 2025: páginas oficiais registradas.
+- Desmembrar provas por dia, cor, aplicação e gabarito, evitando duplicação de itens equivalentes.
 
-## Estado de processamento
-- Nenhuma prova foi processada pelo Gemini.
-- Nenhuma classificação pedagógica foi executada ou revisada.
-- Nenhuma autorização de redistribuição foi confirmada.
-- Nenhum PDF foi armazenado no repositório.
-- O catálogo contém referências oficiais e metadados; ainda não alimenta automaticamente os simulados do site.
+## Estado do processamento
+- Nenhum PDF foi processado pelo Gemini nesta etapa.
+- Nenhuma questão foi extraída ou revisada.
+- Nenhuma questão foi integrada aos simulados.
+- O catálogo e manifesto agora registram a confirmação de autorização informada pelo responsável.
+- Antes de processar em lote, validar que a configuração do Gemini e do ambiente permanece dentro dos termos aplicáveis e sem habilitar cobrança.
 
 ## Próximas tarefas
-1. Identificar links diretos de provas do IFSP 2024.1 e 2025.1 e documentos específicos do 2025.2.
-2. Localizar e conferir o gabarito final do IFSP 2026.1.
-3. Desmembrar ENEM 2023–2025 por dia, caderno, cor e aplicação.
-4. Conferir individualmente os links ETEC e registrar eventuais retificações.
-5. Verificar direitos de uso antes de baixar, extrair, transformar ou exibir conteúdo.
-6. Planejar ingestão somente depois da verificação de conformidade, dos termos aplicáveis ao uso do Gemini e da confirmação de custo zero.
-
-## Relação com o site
-O repositório do site é `juliomaster087-hub/layla`. Este acervo permanece separado e funciona como catálogo e espaço de curadoria. Nenhuma prova foi automaticamente integrada aos simulados.
-
-
-## Auditoria de direitos — 13/12/2026
-- Pesquisa documental preliminar registrada em `docs/AUDITORIA_DIREITOS_2026-12-13.md`.
-- ENEM/INEP: links oficiais e metadados podem permanecer; a Portaria Inep nº 591/2026 não concede licença geral de republicação de questões.
-- ETEC/CPS: base oficial indica conteúdo não sigiloso/restrito, mas os termos do Vestibulinho/FAT preservam direitos de propriedade intelectual; licença de reutilização externa não identificada.
-- IFSP: provas e gabaritos são publicados oficialmente, mas não foi localizada licença clara para extração em lote, processamento por IA ou republicação.
-- Todos os registros permanecem com `rightsStatus: not_verified`.
-- Até autorização/licença específica: não baixar em lote, não enviar provas integrais ao Gemini, não extrair questões e não publicar enunciados, alternativas ou imagens. Manter links oficiais e metadados.
-- Próximo passo de conformidade: encaminhar pedidos escritos de autorização/orientação ao INEP, CPS/FAT e IFSP/organizadora.
+1. Completar URLs e identificar arquivos oficiais ainda ausentes.
+2. Baixar apenas documentos cobertos pelas autorizações.
+3. Processar por lotes pequenos, mantendo proveniência e página de origem.
+4. Conferir gabaritos finais, anuladas e retificações.
+5. Revisão humana das questões e explicações antes da publicação.
+6. Integrar ao banco dos simulados em uma etapa separada.
