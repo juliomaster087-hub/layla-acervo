@@ -50,3 +50,7 @@ Cada pedido deve descrever a LAYLA como plataforma independente e gratuita e esp
 
 ## Limitações
 Pesquisa documental em páginas e termos públicos, não parecer jurídico. Não foi localizada autorização escrita de INEP, CPS/FAT ou IFSP para o escopo integral pretendido. A situação pode variar conforme autoria, contratos com bancas e elementos de terceiros. Antes de lançamento com reprodução sistemática, solicitar revisão jurídica por responsável adulto qualificado.
+
+
+## Adendo — confirmação do responsável (13/12/2026)
+O responsável pelo projeto confirmou que obteve permissões formais para INEP/ENEM, Centro Paula Souza/ETEC e IFSP, abrangendo armazenamento dos PDFs, processamento pelo Gemini, extração de questões e publicação na LAYLA. A documentação não foi compartilhada nem inspecionada independentemente. A confirmação foi registrada nos catálogos como `authorized_scope_user_confirmed`; cada item ainda deve ser associado ao escopo aplicável e respeitar eventuais condições e direitos de terceiros.
