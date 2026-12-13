@@ -19,7 +19,7 @@ Repositório público de **referências oficiais, metadados e curadoria** de pro
 - `analysis/`: relatórios agregados e estatísticas próprias, sem reproduzir conteúdo protegido.
 
 ## Status inicial
-13 registros de fontes (6 ETEC, 4 IFSP e 3 ENEM) foram migrados do catálogo de desenvolvimento da LAYLA. O manifesto `catalog/ingestao.json` organiza os documentos identificados e sinaliza os links individuais ainda pendentes. Os PDFs não foram copiados nem processados; os direitos de redistribuição permanecem **não verificados**.
+14 registros de fontes (6 ETEC, 5 IFSP e 3 ENEM) foram migrados do catálogo de desenvolvimento da LAYLA. O manifesto `catalog/ingestao.json` organiza os documentos identificados e sinaliza os links individuais ainda pendentes. Os PDFs não foram copiados nem processados; os direitos de uso e redistribuição permanecem **não verificados**. O IFSP 2026.1 agora tem links para os cadernos integrados Tipo 1/2 e gabaritos preliminares, identificados separadamente.
 
 ## Regras de segurança
 - Não enviar chaves de API, tokens, dados pessoais ou credenciais para este repositório.
