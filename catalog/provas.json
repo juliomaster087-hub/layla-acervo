@@ -1,10 +1,11 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-13",
   "notes": [
     "Links apontam para fontes oficiais identificadas durante a pesquisa inicial.",
     "rightsStatus=not_verified significa que não há autorização de redistribuição documentada.",
-    "Campos de documento ausentes indicam que os links individuais ainda precisam ser identificados e conferidos."
+    "Campos de documento ausentes indicam que os links individuais ainda precisam ser identificados e conferidos.",
+    "IFSP 2026.1 adicionado em 2026-12-13 com cadernos Tipo 1/2 e gabaritos preliminares ligados à notícia oficial; gabarito final ainda precisa ser confirmado."
   ],
   "sources": [
     {
@@ -182,6 +183,23 @@
       "assetsStatus": "individual_files_to_verify",
       "rightsStatus": "not_verified",
       "lastReviewedAt": "2026-12-12"
+    },
+    {
+      "id": "ifsp-2026-1",
+      "track": "IFSP",
+      "institution": "Instituto Federal de São Paulo",
+      "year": 2026,
+      "edition": "1º semestre — cursos técnicos integrados, concomitantes e subsequentes",
+      "sourceUrl": "https://www.ifsp.edu.br/index.php/ejif2024/17-ultimas-noticias/5551-confira-os-gabaritos-preliminares-das-provas-de-selecao-dos-cursos-tecnicos",
+      "examAUrl": "https://concurso30.fundacaocefetminas.org.br/documentos/CadernodeProvaTIPO1Integrado122639008142733807990.pdf",
+      "examBUrl": "https://concurso30.fundacaocefetminas.org.br/documentos/CadernodeProvaTIPO2Integrado122639008143044863492.pdf",
+      "answerKeyAUrl": "https://concurso30.fundacaocefetminas.org.br/documentos/GabaritoPreliminarIFSPintegradopublicado122639008143426588325.pdf",
+      "answerKeyBUrl": "https://concurso30.fundacaocefetminas.org.br/documentos/GabaritoPreliminarIFSPconc122639008144293936963.pdf",
+      "sourceStatus": "official_files_verified",
+      "assetsStatus": "integrated_type_1_type_2_exam_and_preliminary_keys_verified; final_key_pending",
+      "rightsStatus": "not_verified",
+      "lastReviewedAt": "2026-12-13",
+      "notes": "Cadernos Tipo 1/2 do integrado verificados; gabaritos PDF contêm chaves preliminares para integrado e concomitante/subsequente. Não tratar como gabarito final."
     }
   ]
 }
