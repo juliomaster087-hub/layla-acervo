@@ -6,9 +6,52 @@
     "rightsStatus=not_verified significa que não há autorização de redistribuição documentada.",
     "Campos de documento ausentes indicam que os links individuais ainda precisam ser identificados e conferidos.",
     "IFSP 2026.1 adicionado em 2026-12-13 com cadernos Tipo 1/2 e gabaritos preliminares ligados à notícia oficial; gabarito final ainda precisa ser confirmado.",
-    "Em 2026-12-13, usuário confirmou que obteve permissões formais para ENEM/INEP, ETEC/CPS e IFSP, abrangendo armazenamento, processamento por Gemini, extração e publicação na LAYLA. A evidência não foi compartilhada; status registra confirmação do responsável pelo projeto e não verificação independente."
+    "Em 2026-12-13, usuário confirmou que obteve permissões formais para ENEM/INEP, ETEC/CPS e IFSP, abrangendo armazenamento, processamento por Gemini, extração e publicação na LAYLA. A evidência não foi compartilhada; status registra confirmação do responsável pelo projeto e não verificação independente.",
+    "Em 2026-12-13 foram identificados e adicionados os PDFs oficiais do Vestibulinho ETEC 2027.1 (exame 06/12/2026) e do IFSP 2027.1 Integrado (caderno e gabarito definitivo)."
   ],
   "sources": [
+    {
+      "id": "ifsp-2027-1",
+      "track": "IFSP",
+      "institution": "Instituto Federal de São Paulo",
+      "year": 2027,
+      "edition": "1º semestre — cursos técnicos integrados",
+      "sourceUrl": "https://processoseletivo.ifsp.edu.br/cursos-tecnicos-2027-1/todos-documentos/",
+      "examUrl": "https://processoseletivo.ifsp.edu.br/media/public/b/b8a5zzas16ucrbkctvezipuba/ar/are32436kngdi1huzvr3tak76.pdf",
+      "answerKeyUrl": "https://processoseletivo.ifsp.edu.br/media/public/b/b8a5zzas16ucrbkctvezipuba/ap/apgxaboci23gaz65y2el11fzc.pdf",
+      "sourceStatus": "official_files_verified",
+      "assetsStatus": "official_booklet_and_final_key_verified_30_questions_14_pages",
+      "rightsStatus": "authorized_scope_user_confirmed",
+      "rightsConfirmedAt": "2026-12-13",
+      "rightsScope": [
+        "pdf_storage",
+        "gemini_processing",
+        "question_extraction",
+        "question_display_in_layla"
+      ],
+      "rightsEvidence": "User confirmation received 2026-12-13; authorization document not independently inspected."
+    },
+    {
+      "id": "etec-2027-1",
+      "track": "ETEC",
+      "institution": "Centro Paula Souza",
+      "year": 2027,
+      "edition": "1º semestre — Ensino Técnico",
+      "sourceUrl": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/2027-1sem.asp?m=1",
+      "examUrl": "https://fatweb.s3.amazonaws.com/vestibulinhoetec/gabarito/20271466028/A-CADERNO-VESTIBULINHO-1SEM2027.pdf",
+      "answerKeyUrl": "https://fatweb.s3.amazonaws.com/vestibulinhoetec/gabarito/20271466028/A-GABARITO-VESTIBULINHO-1SEM2027.pdf",
+      "sourceStatus": "official_files_verified",
+      "assetsStatus": "official_booklet_and_key_verified_50_questions_24_pages",
+      "rightsStatus": "authorized_scope_user_confirmed",
+      "rightsConfirmedAt": "2026-12-13",
+      "rightsScope": [
+        "pdf_storage",
+        "gemini_processing",
+        "question_extraction",
+        "question_display_in_layla"
+      ],
+      "rightsEvidence": "User confirmation received 2026-12-13; authorization document not independently inspected."
+    },
     {
       "id": "etec-2025-1",
       "track": "ETEC",
