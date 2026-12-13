@@ -35,6 +35,44 @@
   },
   "sources": [
     {
+      "sourceId": "ifsp-2027-1",
+      "track": "IFSP",
+      "examPdf": "https://processoseletivo.ifsp.edu.br/media/public/b/b8a5zzas16ucrbkctvezipuba/ar/are32436kngdi1huzvr3tak76.pdf",
+      "answerKeyPdf": "https://processoseletivo.ifsp.edu.br/media/public/b/b8a5zzas16ucrbkctvezipuba/ap/apgxaboci23gaz65y2el11fzc.pdf",
+      "officialLandingPage": "https://processoseletivo.ifsp.edu.br/cursos-tecnicos-2027-1/todos-documentos/",
+      "availability": "direct_exam_and_final_key_links_verified",
+      "questionCount": 30,
+      "ingestionStatus": "not_downloaded_or_processed",
+      "rightsStatus": "authorized_scope_user_confirmed",
+      "rightsConfirmedAt": "2026-12-13",
+      "rightsScope": [
+        "pdf_storage",
+        "gemini_processing",
+        "question_extraction",
+        "question_display_in_layla"
+      ],
+      "rightsEvidence": "User confirmation received 2026-12-13; authorization document not independently inspected."
+    },
+    {
+      "sourceId": "etec-2027-1",
+      "track": "ETEC",
+      "examPdf": "https://fatweb.s3.amazonaws.com/vestibulinhoetec/gabarito/20271466028/A-CADERNO-VESTIBULINHO-1SEM2027.pdf",
+      "answerKeyPdf": "https://fatweb.s3.amazonaws.com/vestibulinhoetec/gabarito/20271466028/A-GABARITO-VESTIBULINHO-1SEM2027.pdf",
+      "officialLandingPage": "https://vestibulinho.etec.sp.gov.br/provas-gabaritos/2027-1sem.asp?m=1",
+      "availability": "direct_exam_and_final_key_links_verified",
+      "questionCount": 50,
+      "ingestionStatus": "not_downloaded_or_processed",
+      "rightsStatus": "authorized_scope_user_confirmed",
+      "rightsConfirmedAt": "2026-12-13",
+      "rightsScope": [
+        "pdf_storage",
+        "gemini_processing",
+        "question_extraction",
+        "question_display_in_layla"
+      ],
+      "rightsEvidence": "User confirmation received 2026-12-13; authorization document not independently inspected."
+    },
+    {
       "sourceId": "etec-2025-1",
       "track": "ETEC",
       "examPdf": "https://fatweb.s3.amazonaws.com/vestibulinhoetec/gabarito/20251468190/Prova.pdf",
