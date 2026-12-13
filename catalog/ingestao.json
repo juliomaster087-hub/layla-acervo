@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-13",
   "purpose": "Manifesto para a futura ingestão automatizada das provas. A IA deve buscar e ler os documentos nas fontes oficiais indicadas; este arquivo não contém enunciados nem alternativas.",
   "policy": {
     "publishQuestionText": false,
@@ -152,6 +152,20 @@
       "availability": "official_page_lists_exam_and_key_links_by_day_and_color",
       "ingestionStatus": "not_downloaded_or_processed",
       "rightsStatus": "not_verified"
+    },
+    {
+      "sourceId": "ifsp-2026-1",
+      "track": "IFSP",
+      "examPdfA": "https://concurso30.fundacaocefetminas.org.br/documentos/CadernodeProvaTIPO1Integrado122639008142733807990.pdf",
+      "examPdfB": "https://concurso30.fundacaocefetminas.org.br/documentos/CadernodeProvaTIPO2Integrado122639008143044863492.pdf",
+      "preliminaryAnswerKeyPdfA": "https://concurso30.fundacaocefetminas.org.br/documentos/GabaritoPreliminarIFSPintegradopublicado122639008143426588325.pdf",
+      "preliminaryAnswerKeyPdfB": "https://concurso30.fundacaocefetminas.org.br/documentos/GabaritoPreliminarIFSPconc122639008144293936963.pdf",
+      "officialLandingPage": "https://www.ifsp.edu.br/index.php/ejif2024/17-ultimas-noticias/5551-confira-os-gabaritos-preliminares-das-provas-de-selecao-dos-cursos-tecnicos",
+      "availability": "direct_integrated_type_1_type_2_exam_and_preliminary_key_links_verified",
+      "ingestionStatus": "not_downloaded_or_processed",
+      "answerKeyStatus": "preliminary_only_final_key_pending",
+      "rightsStatus": "not_verified",
+      "notes": "A notícia oficial confirma a publicação dos cadernos. Os gabaritos ligados são preliminares; não usar como chave final sem conferir publicação definitiva."
     }
   ]
 }
