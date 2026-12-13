@@ -54,3 +54,13 @@
 
 ## Relação com o site
 O repositório do site é `juliomaster087-hub/layla`. Este acervo permanece separado e funciona como catálogo e espaço de curadoria. Nenhuma prova foi automaticamente integrada aos simulados.
+
+
+## Auditoria de direitos — 13/12/2026
+- Pesquisa documental preliminar registrada em `docs/AUDITORIA_DIREITOS_2026-12-13.md`.
+- ENEM/INEP: links oficiais e metadados podem permanecer; a Portaria Inep nº 591/2026 não concede licença geral de republicação de questões.
+- ETEC/CPS: base oficial indica conteúdo não sigiloso/restrito, mas os termos do Vestibulinho/FAT preservam direitos de propriedade intelectual; licença de reutilização externa não identificada.
+- IFSP: provas e gabaritos são publicados oficialmente, mas não foi localizada licença clara para extração em lote, processamento por IA ou republicação.
+- Todos os registros permanecem com `rightsStatus: not_verified`.
+- Até autorização/licença específica: não baixar em lote, não enviar provas integrais ao Gemini, não extrair questões e não publicar enunciados, alternativas ou imagens. Manter links oficiais e metadados.
+- Próximo passo de conformidade: encaminhar pedidos escritos de autorização/orientação ao INEP, CPS/FAT e IFSP/organizadora.
