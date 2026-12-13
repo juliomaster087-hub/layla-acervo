@@ -1,50 +1,38 @@
 # Direitos, ingestão e curadoria
 
-## Regra principal
-A disponibilidade de uma prova em um site oficial não significa, por si só, que a LAYLA ou este repositório tenham autorização para copiar, armazenar, transformar, exibir ou redistribuir seu conteúdo.
+## Confirmação recebida
+Em 13/12/2026, o responsável pelo projeto confirmou que obteve permissões formais para ENEM/INEP, Centro Paula Souza/ETEC e IFSP, incluindo armazenamento de PDFs, processamento pelo Gemini, extração de questões e exibição na LAYLA. A documentação não foi compartilhada nem inspecionada independentemente. Por isso, os metadados usam o estado `authorized_scope_user_confirmed`, não uma declaração de auditoria jurídica independente.
 
-Até existir evidência suficiente e registrada, cada item permanece com `rightsStatus: not_verified`. Não publicar cópias de PDFs, enunciados, alternativas, imagens, charges, mapas, gráficos ou textos-base protegidos.
-
-## O que pode ser publicado neste catálogo
-- Instituição, ano, edição, modalidade e identificador do processo.
-- Links para páginas e documentos mantidos nos domínios oficiais.
-- Metadados factuais e status de verificação.
-- Estatísticas e análises próprias, desde que não revelem conteúdo protegido nem dados pessoais.
-
-## O que exige análise antes da publicação
-- Arquivos PDF integrais ou parciais.
-- Enunciados e alternativas transcritos.
-- Imagens, fotografias, charges, mapas, gráficos e textos de apoio.
-- Questões adaptadas ou transformadas que ainda reproduzam expressão protegida.
-
-Para cada autorização, registrar titular, escopo, finalidade, território, prazo, atribuição exigida, evidência documental e responsável pela conferência. Se a situação não estiver clara, manter somente o link oficial e buscar orientação do titular ou avaliação jurídica apropriada.
+## Limites operacionais
+- Aplicar somente às instituições, edições, documentos, operações e períodos efetivamente cobertos por cada autorização.
+- Preservar atribuição e avisos exigidos pelos titulares.
+- Verificar separadamente conteúdos de terceiros incorporados às provas (textos, fotografias, charges, mapas e gráficos).
+- Não publicar PDFs ou questões quando a autorização específica não cobrir a operação.
+- Registrar data, versão, fonte, página e status de revisão de cada item.
+- Não incluir dados pessoais de candidatos.
 
 ## Fluxo de ingestão
 1. Identificar a página oficial e a edição exata.
-2. Identificar cada caderno, dia, cor, turno, aplicação e gabarito.
-3. Abrir e conferir os links; registrar data e resultado da conferência.
-4. Conferir versões retificadas, questões anuladas e critérios especiais.
-5. Avaliar direitos separadamente para armazenamento, extração, transformação, exibição e redistribuição.
-6. Só então processar documentos cujo tratamento esteja autorizado.
-7. Extrair metadados pedagógicos com proveniência e referência de página.
-8. Submeter classificação e gabarito à revisão humana.
-9. Publicar apenas itens com direitos e revisão concluídos.
+2. Confirmar que a autorização cobre o documento e a operação pretendida.
+3. Identificar caderno, dia, cor, turno, aplicação e gabarito.
+4. Baixar e armazenar os documentos autorizados em local apropriado; não usar o repositório público como depósito de PDFs sem necessidade.
+5. Processar em lotes pequenos, com proveniência e referência de página.
+6. Extrair enunciados, alternativas, imagens e metadados somente dentro do escopo autorizado.
+7. Conferir gabaritos finais, retificações e questões anuladas.
+8. Submeter extração, classificação e explicação à revisão humana.
+9. Integrar ao banco de simulados somente itens aprovados.
 
 ## Estados padronizados
 - `not_checked`: ainda não conferido.
 - `official_page_found`: página institucional localizada.
 - `official_file_link_verified`: arquivo aberto e correspondência conferida.
-- `rights_not_verified`: não há autorização de redistribuição documentada.
-- `rights_cleared`: há evidência documentada para o uso especificado.
+- `authorized_scope_user_confirmed`: responsável confirmou que há autorização formal para o escopo registrado; evidência não inspecionada independentemente.
+- `rights_cleared`: autorização documental conferida por responsável designado para o uso específico.
 - `pending_review`: análise pedagógica ou humana pendente.
 - `reviewed`: revisão concluída e registrada.
 
-## IA e proteção de dados
-Não colocar chaves, tokens, credenciais, dados de candidatos ou informações pessoais no GitHub. Não enviar PDFs a um provedor de IA antes de verificar os termos de idade, uso em serviços destinados a menores, retenção, treinamento, revisão humana, localização e custo. A autorização familiar não substitui os termos do fornecedor.
-
-## Custos
-O projeto não deve cadastrar cartão, habilitar faturamento ou aceitar serviços que possam gerar cobrança. Ao atingir limites gratuitos, pausar o processamento; nunca ativar fallback pago automaticamente.
-
-
-## Auditoria documental (13/12/2026)
-Consulte docs/AUDITORIA_DIREITOS_2026-12-13.md. Até existir licença ou autorização escrita, ficam mantidos somente links oficiais e metadados; cópia, armazenamento, extração em lote, processamento Gemini e republicação não estão liberados.
+## IA, segurança e custos
+- Manter chaves e credenciais somente em secrets do servidor.
+- Não incluir dados pessoais de candidatos nos prompts.
+- Verificar os termos aplicáveis ao uso do provedor e ao público-alvo.
+- Não habilitar billing, cartão ou fallback pago. Ao atingir limites gratuitos, pausar o processamento.
